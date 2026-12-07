@@ -6,10 +6,12 @@ Ray-tracing position fetch: off, and its preview runtime is not in the package.
 Runtime: Agility SDK D3D12Core 1.620.2.0.20261106.5, DLSS 310,9,16,0, FSR upscaler 4.1.2.4555, Visual C++ runtime 14.51.36247.0.
 Licences: LICENSE (GPL-3.0-or-later), licenses\ (SOURCES.txt says where each comes from). Source: SOURCE-OFFER.txt.
 
-Guide/perf build 2026-12-07 13:32
-SHA-256: 6AF5A9B0B2EED2ABA9F84B58AF7573B27761A1919DE3E60ECE405D21738B938B
-Source: guide-fixes branch, commit 325faa8 on larp-dilih 1.2.3
+Guide/perf build 2026-12-07 13:55
+SHA-256: B8FA1D2B0D461B4F542459CBC15BFC3A568A76FABF3B1EB3D8D5EDA98A5C80C4
+Source: master, commit a132103 on larp-dilih 1.2.3
 Includes: PR #1450 tiered WDDM residency; PR #1122 auto stream budget below 10 GiB;
 guide fixes 5 (texture heap packing / emptiest-heap retirement), 6 (stale alias-pool
-view slots), 8b (heapfeed epoch/TAKING), 11 (lean heapfeed pieces / clustered copy runs).
-Previous exe backed up as bin\larp.exe.guide-c0ec (C0EC65F0...).
+view slots), 8b (heapfeed epoch/TAKING), 11 (lean heapfeed pieces / clustered copy runs);
+LARP_KEPT_MIPS_MB cap wired into the kept-texture store.
+Previous exes backed up as bin\larp.exe.guide-6af5 (6AF5A9B0...) and
+bin\larp.exe.guide-c0ec (C0EC65F0...).
