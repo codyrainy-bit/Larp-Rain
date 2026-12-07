@@ -1,0 +1,7 @@
+larp-dilih tester package larp-dilih-7c3d00a2f
+Built 2026-12-07 01:10 from branch rel/1.2.3, commit 7c3d00a2fcc3f5d89cb158a02b354806b9030209 (2026-12-07 01:08:26 -0700), in a clean checkout.
+Packaged by scripts\package-testers.ps1 of commit 7c3d00a2f.
+Replacement shaders: included (85 in bin\shader-replace)
+Ray-tracing position fetch: off, and its preview runtime is not in the package.
+Runtime: Agility SDK D3D12Core 1.620.2.0.20261106.5, DLSS 310,9,16,0, FSR upscaler 4.1.2.4555, Visual C++ runtime 14.51.36247.0.
+Licences: LICENSE (GPL-3.0-or-later), licenses\ (SOURCES.txt says where each comes from). Source: SOURCE-OFFER.txt.

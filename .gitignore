@@ -1,0 +1,6 @@
+cache/
+data/
+logs/
+game-dir.txt
+larp.exe.orig-*
+*.log

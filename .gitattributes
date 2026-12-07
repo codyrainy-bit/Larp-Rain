@@ -1,0 +1,2 @@
+# Replacement shader data is read verbatim; never apply EOL conversion.
+bin/shader-replace/** -text
